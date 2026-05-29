@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Quick Notes</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+      font-size: 16px; line-height: 1.7; color: #2C2C2C;
+      background: #FAFAFA; padding: 40px 20px;
+    }
+    .container { max-width: 720px; margin: 0 auto; background: #FFF; border-radius: 12px; padding: 48px; box-shadow: 0 2px 20px rgba(0,0,0,0.08); }
+    h1 { font-size: 28px; color: #5A4500; margin-bottom: 6px; }
+    .updated { font-size: 13px; color: #999; margin-bottom: 32px; }
+    h2 { font-size: 20px; color: #5A4500; margin: 32px 0 12px; }
+    p, li { color: #555; margin-bottom: 10px; }
+    ul { padding-left: 24px; margin-bottom: 16px; }
+    strong { color: #2C2C2C; }
+    hr { border: none; border-top: 1px solid #EEE; margin: 32px 0; }
+  </style>
+</head>
+<body>
+<div class="container">
+
+<h1>Privacy Policy</h1>
+<p class="updated">Last updated: May 28, 2026</p>
+
+<p><strong>Quick Notes</strong> ("the Extension") is a sticky-note tool that lets you create, move, and persist notes on any webpage. This policy explains what data the Extension collects, how it is used, and your rights.</p>
+
+<hr />
+
+<h2>Data Collection</h2>
+<p>The Extension <strong>does not collect, transmit, or share any personal data</strong>. All information you create (notes, their text, positions, colors, and visibility preferences) is stored exclusively in your browser's local storage (<code>chrome.storage.local</code>).</p>
+<ul>
+  <li>No data is sent to any remote server, API, or third party.</li>
+  <li>No analytics, tracking, or telemetry of any kind is included.</li>
+  <li>The Extension does not use cookies, web beacons, or similar technologies.</li>
+</ul>
+
+<h2>Data Stored</h2>
+<p>The following data is saved on your local device:</p>
+<ul>
+  <li><strong>Note content</strong> — text you type into sticky notes</li>
+  <li><strong>Note metadata</strong> — position (x, y), size (w, h), color, and stacking order (z-index)</li>
+  <li><strong>Visibility preference</strong> — whether notes are shown or hidden on a given page</li>
+  <li><strong>Preferred color</strong> — your last-used note color for quick creation</li>
+</ul>
+<p>This data is partitioned by page URL. Notes created on one website never appear on another.</p>
+
+<h2>Data Removal</h2>
+<p>You can delete individual sticky notes by clicking their <strong>×</strong> button. To remove all notes for a page, delete them manually. To clear all extension data, go to <code>chrome://extensions</code>, click <strong>Details</strong> for Quick Notes, then under <strong>Privacy and Security</strong> choose <strong>Clear storage</strong>. Uninstalling the Extension also removes all stored data.</p>
+
+<h2>Permissions</h2>
+<p>The Extension requests certain Chrome permissions purely for local functionality:</p>
+<ul>
+  <li><strong><code>storage</code></strong> — saves notes and preferences locally on your device.</li>
+  <li><strong><code>activeTab</code></strong> — allows the popup to communicate with the current page's content script.</li>
+  <li><strong><code>scripting</code></strong> — injects the content script into pages so sticky notes can be rendered.</li>
+  <li><strong><code>tabs</code></strong> — queries the active tab to send messages between popup and content script.</li>
+  <li><strong><code>&lt;all_urls&gt;</code></strong> (content script match) — lets you create notes on any webpage you visit.</li>
+</ul>
+<p>No permission is used to read, modify, or transmit network requests or personal information.</p>
+
+<h2>Third Parties</h2>
+<p>The Extension does not include any third-party code, libraries, or services that process user data.</p>
+
+<h2>Changes to This Policy</h2>
+<p>If this policy is updated, the "Last updated" date at the top will reflect the change. Since the Extension does not transmit data, no notification is required.</p>
+
+<h2>Contact</h2>
+<p>If you have questions about this privacy policy, please open an issue on the <a href="https://github.com/anomalyco/opencode/issues">project repository</a>.</p>
+
+</div>
+</body>
+</html>
